@@ -29,7 +29,9 @@ Don't forget to add the below permission in the manifest.
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
 Obtain the necessary credentials for the widget from the Goodies section of the Happyfox Chat Account.
+
 **Initialising the Widget**
+
 The general structure of initialising a widget is given below:
 
 ```
@@ -74,15 +76,17 @@ WidgetApplication.getWidget().show(MainActivity.this);
 ```
 
 ## Step 3 - Listening to the events when the widget is not visible during an active conversation:
-**1. Let the Application class implement the HFCNotificationSubscriptionListener interface** _For example_,
+**1. Let the Application class implement the HFCNotificationSubscriptionListener interface.** 
+_For example_,
 ```
 public class WidgetApplication extends Application implements HFCNotificationSubscriptionListener 
 ```
-**2. Make the widget subscribe to this interface after the init is called.** _For example_,
+**2. Make the widget subscribe to this interface after the init is called.** 
+_For example_,
 ```
 mWidget.subscribeForHFCNotificationListener(this);
 ```
-**3. Implement the overridden the method of the interface in the Application class.** 
+**3. Implement the overridden method of the interface in the Application class.** 
 ```
     @Override
     public void onSubscribedNotificationEventReceived(Object obj) {
