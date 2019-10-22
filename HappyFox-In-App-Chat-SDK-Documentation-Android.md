@@ -1,5 +1,3 @@
-# HappyFox Chat SDK for Android
-
 # Overview
 **HappyFox Chat SDK** is a library to provide in-app Live chat support for your app's users, by connecting with HappyFox Chat. Your app’s users can chat with your agents from inside your app.
 
