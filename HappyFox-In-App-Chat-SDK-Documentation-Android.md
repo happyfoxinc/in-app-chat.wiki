@@ -116,7 +116,7 @@ mWidget.subscribeForHFCNotificationListener(this);
 Add the below dependencies in your app level build.gradle file. These dependencies are internally used by the SDK so it is mandatory to be added for the SDK to function as required.
 ```
     implementation 'com.google.code.gson:gson:2.8.5'
-    implementation 'com.loopj.android:android-async-http:1.4.9'
+    implementation 'com.loopj.android:android-async-http:1.4.10'
     implementation 'android.arch.lifecycle:extensions:1.1.0'
     implementation 'io.michaelrocks:libphonenumber-android:8.9.10'
 ```
