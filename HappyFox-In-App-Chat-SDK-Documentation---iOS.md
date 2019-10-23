@@ -15,25 +15,25 @@ HappyFox Chat SDK makes it easy for mobile developers to build in-app Live chat 
 
 2. In the Xcode Project Navigator, select your project and then select the app target that you want the SDK to be integrated with:
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/App%20Target.png?raw=true" width="600" height="371">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/App%20Target.png?raw=true" width="600" height="371">
 
 ***
 
 3. Go to **General** tab and scroll down until you see Embedded Binaries, and select the "**+**" button:
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Embedded%20Binary.png?raw=true" width="600" height="346">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Embedded%20Binary.png?raw=true" width="600" height="346">
 
 ***
 
 4. On the bottom-left of the pop-up, click on the "**Add Other**" button and pick the **HFCMobileSDK.framework** file that you downloaded earlier.
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Add%20Other.png?raw=true" width="390" height="448">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Add%20Other.png?raw=true" width="390" height="448">
 
 ***
 
 5. A prompt will appear when importing, where you need to check the "**Copy items if needed**" radio button. This is important.
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Copy%20Items%20If%20Needed.png?raw=true" width="600" height="354">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Copy%20Items%20If%20Needed.png?raw=true" width="600" height="354">
 
 ***
 
@@ -65,11 +65,11 @@ Using the Widget library is fairly straight-forward.
 ### Step 1 - Authentication:
 Widget initialisation requires an Embed Token and a License Token, which can be obtained from **HappyFoxChat's** "Apps" section. 
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Apps.png?raw=true" width="600" height="276">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Apps.png?raw=true" width="600" height="276">
 
 ***
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Tokens.png?raw=true" width="600" height="317">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Tokens.png?raw=true" width="600" height="317">
 
 ***
 
@@ -281,7 +281,7 @@ For reference you can go through this doc: https://developer.clevertap.com/docs/
 
 After downloading the p12 certificate upload it to HappyFox Chat app from the Apps section.
 
-<img src="https://github.com/happyfoxinc/happyfoxchat-ios-sdk/blob/master/Documentation%20Resources/Push%20Notifications.png" width="600" height="323">
+<img src="https://github.com/happyfoxinc/in-app-chat/blob/master/Documentation%20Resources/Push%20Notifications.png" width="600" height="323">
 
 
 ### Registering for push notifications
